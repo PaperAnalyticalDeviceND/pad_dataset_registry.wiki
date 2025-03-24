@@ -1,4 +1,4 @@
-## Structure
+## Structure (from Claude)
 ```
 pad_dataset_registry/
 ├── .github/
