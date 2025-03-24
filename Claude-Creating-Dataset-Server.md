@@ -1,4 +1,5 @@
 ## Structure
+```
 pad_dataset_registry/
 ├── .github/
 │   └── workflows/
@@ -45,6 +46,7 @@ pad_dataset_registry/
 ├── src/                               # Source code (existing)
 ├── README.md                          # Main repository documentation
 └── pyproject.toml                     # Project configuration (existing)
+```
 
 ## Overview
 Now I'll summarize what I've implemented for the PAD Dataset Registry server:
